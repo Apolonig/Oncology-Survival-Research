@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets
+data/
+datasets/
+*.csv
+*.parquet
+*.feather
+*.xlsx
+*.zip
+
+# Trained models
+models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.h5
+*.cbm
+
+# Experiment results
+outputs/
+artifacts/
+logs/
+mlruns/
+wandb/
+catboost_info/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+.access_token
+
+# Development tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
